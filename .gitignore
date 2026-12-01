@@ -1,0 +1,16 @@
+# середовище і зібраний KenLM (відтворюються ноутбуком 00)
+.venv/
+tools/
+toy/
+
+# великі файли: корпус (~5.5 ГБ) і моделі (~3.6 ГБ) — відтворюються ноутбуками 01 і 02
+data/*
+!data/corpus_stats.csv
+models/*
+!models/models_table.csv
+
+# службове
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+*.zip
